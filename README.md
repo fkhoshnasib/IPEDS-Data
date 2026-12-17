@@ -1,4 +1,4 @@
-# IPEDS-Data
+# IPEDS data info
 
 2/25/2019
 
